@@ -1,47 +1,83 @@
+
 <!DOCTYPE html>
 <html>
 <head>
     <title>My Website</title>
-
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
     <div class="container">
-    
+        <!-- row  -->
         <div class="row">
-            <div class="col-lg-6">
-                <div class="alert alert-primary" role="alert">
-                    A message
-                </div>
+            <!-- colunm -->
             <div class="col-12 col-lg-6">
-                <h1>Our menu</h1>
-                <h2>amok fish</h2>
-                <p>amok is a traditional dish for cambodia</p>
-                <img src="amok.jpeg" class="img-fluid"/>
-                <h2>hello from my cat</h2>
-                <p>my cat is a cutest cat in the world</p>
-                <img src="sakada cat.jpeg" class="img-fluid"/>
-            </div>
+                <div class="alert alert-primary" role="alert">
+                    Try our new somlorkokor
+                </div>
 
+                <h1>Our menu</h1>
+                <!-- row -->
+                <div class="row">
+                    <!-- column -->
+                    <div class="col-12 col-lg-6"> 
+                        <div class="card">
+                            <img src="amok.jpeg" class="card-img-top"/>
+                             </div>
+                        <div class="card-body">
+                            <h1 class="card-title">Amok Fish</h1>
+                            <p class="card-text">This is the most poplutar and traditional food in Cambodia</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-6">   
+                        <div class="card"> 
+                             <img src="images (1).webp" class="card-img-top"/>
+
+                        </div>
+                        <div class="card-body">
+                            <!-- add food to our manu-->
+                            <h1 class="card-title">Somlor korko <span class="badge bg-primary"> NEW </span></h1>
+                            <p class="card-text">Somlor korko is mix with all vegetable around the house</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <div class="card"> 
+                            <img src="Photos Library.jpeg" class="card-img-top"/>
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card">Bok Terkkreang</h2>
+                            <p class="card-text">Bok TerkKreang is my dad favorite</p>
+                        </div>  
+
+                    </div>
+                </div>
+                
+                
+                
             </div>
-            <div class="col-12 col-lg-6"> 
-                <h2>our price</h2>
+            <!-- new column for price -->
+            <div class="col-12 col-lg-6">
+                <h2>Our price</h2>
                 <table class="table">
                     <tr>
-                        <td>amok</td>
-                        <td>5$</td>
+                        <td>Amok</td>
+                        <td>$5</td>
                     </tr>
                     <tr>
-                        <td>cat</td>
-                        <td>Not for sale</td>
+                        <td>Somlor korko</td>
+                        <td>3$</td>
+                            
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Bok Terkkreag</td>
+                        <td>4$</td>
                     </tr>
                 </table>
+
             </div>
         </div>
+    </div>
 
-        </div>
-    
     <h1>Hello Bootstrap!</h1>
-
 </body>
 </html>
