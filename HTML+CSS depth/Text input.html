@@ -9,19 +9,25 @@
     </head>
     <body>
         <form>
-    <h2>Create account</h2>
+    <h2>select Payment Method</h2>
     <input
-        type="checkbox"
-        id="terms"
-        name="terms"
+        type="radio"
+        id="cash"
+        name="payment"
+        value="cash"
         required
-    >
-    <label for="terms">
-        I agree to the terms and conditions
-
-    </label>
+        >
+    <label for="cash">Cash on delevery</label>
+    <br>
+    <input
+    type="radio"
+    id="card"
+    name="payment"
+    value="card"
+     >
+    <label for="card">bank Transfer</label>
     <br><br>
-    <button type="submit"> Register</button>
+    <button type="submit">Continue</button>
 </form>
     </body>
 </html>

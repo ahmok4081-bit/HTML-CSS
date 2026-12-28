@@ -1,0 +1,18 @@
+form {
+    padding: 20px;
+}
+
+input {
+    margin: 10px;
+}
+
+label {
+    cursor: pointer;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: green;
+    color: white;
+    border: none;
+}
